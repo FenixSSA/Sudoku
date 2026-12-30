@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+
+# Xcode user settings and build products
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.build/
+.swiftpm/
+*.app/
+*.xcarchive/
+*.xcresult/
+*.dSYM/
+*.dSYM.zip
+*.ipa
+*.dmg
+*.pkg
+
+# Local credentials and signing assets
+.env
+.env.*
+.netrc
+*.local.xcconfig
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.cer
+*.mobileprovision
+*.provisionprofile
+
+# Local design notes
+/icon-generation-prompt.txt
