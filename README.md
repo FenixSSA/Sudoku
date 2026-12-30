@@ -1,8 +1,8 @@
 # Sudoku
 
-![Sudoku app icon](Sudoku/Assets.xcassets/AppIcon.appiconset/icon_128x128@1x.png)
-
 A native macOS Sudoku game built with SwiftUI. The game interface is in Russian.
+
+![Sudoku running on macOS in dark mode, showing the puzzle grid, pencil marks, and game controls](docs/gameplay.jpg)
 
 ## Features
 
